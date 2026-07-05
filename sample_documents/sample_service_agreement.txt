@@ -1,0 +1,38 @@
+SERVICE AGREEMENT
+
+This Service Agreement ("Agreement") is made on 15 January 2026 between:
+
+Client: Alpine Retail Group ("Client")
+Vendor: Crestline IT Services ("Vendor")
+
+1. SCOPE OF SERVICES
+Vendor agrees to provide website maintenance and IT support services to Client as
+described in Exhibit A (not attached).
+
+2. PAYMENT
+Client shall pay Vendor an amount to be mutually agreed upon from time to time,
+payable "as soon as reasonably possible" after invoicing. Late payments may incur
+additional charges at Vendor's discretion.
+
+3. TERM
+This Agreement begins on the Effective Date and continues indefinitely until further
+notice.
+
+4. CONFIDENTIALITY
+Both parties agree to keep sensitive information private.
+
+5. LIABILITY
+Vendor shall not be liable for any damages of any kind, whether direct or indirect,
+arising from the performance or non-performance of this Agreement, under any
+circumstances whatsoever.
+
+6. RENEWAL
+This Agreement automatically renews unless cancelled.
+
+7. GOVERNING LAW
+This Agreement shall be governed by applicable law.
+
+IN WITNESS WHEREOF, the parties have executed this Agreement.
+
+Alpine Retail Group                              Crestline IT Services
+By: _______________________                       By: _______________________

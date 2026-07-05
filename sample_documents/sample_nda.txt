@@ -1,0 +1,49 @@
+MUTUAL NON-DISCLOSURE AGREEMENT
+
+This Mutual Non-Disclosure Agreement ("Agreement") is entered into as of March 1, 2026
+("Effective Date") by and between:
+
+Northwind Innovations Pvt Ltd, a company incorporated under the laws of Pakistan,
+having its registered office in Lahore ("Disclosing Party"),
+
+and
+
+Bluepeak Software Solutions, a company incorporated under the laws of Pakistan,
+having its registered office in Karachi ("Receiving Party").
+
+1. PURPOSE
+The parties wish to explore a potential business relationship in connection with a joint
+software development project (the "Purpose"). In connection with the Purpose, each party
+may disclose certain confidential and proprietary information to the other party.
+
+2. CONFIDENTIAL INFORMATION
+"Confidential Information" means any information disclosed by either party to the other,
+either directly or indirectly, in writing, orally, or by inspection of tangible objects,
+including without limitation source code, business plans, financial information, and
+customer lists.
+
+3. OBLIGATIONS
+The Receiving Party agrees to hold the Confidential Information in strict confidence and
+not to disclose it to any third party without prior written consent. The Receiving Party
+shall use the same degree of care to protect the Confidential Information as it uses to
+protect its own confidential information, but in no event less than reasonable care.
+
+4. TERM
+This Agreement shall remain in effect for a period of two (2) years from the Effective
+Date, unless terminated earlier by either party upon thirty (30) days written notice.
+
+5. PAYMENT
+No fees are payable under this Agreement. This is a mutual, no-cost confidentiality
+arrangement.
+
+6. GOVERNING LAW
+This Agreement shall be governed by the laws of Pakistan.
+
+7. ENTIRE AGREEMENT
+This Agreement constitutes the entire agreement between the parties concerning the
+subject matter and supersedes all prior discussions.
+
+IN WITNESS WHEREOF, the parties have executed this Agreement as of the Effective Date.
+
+Northwind Innovations Pvt Ltd                    Bluepeak Software Solutions
+By: _______________________                       By: _______________________
